@@ -70,8 +70,8 @@
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryansh00769&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
 </p>
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suryansh00769&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=7dcfff" alt="Activity Graph" />
+<!-- Activity & Profile Summary Card -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Suryansh00769&theme=tokyonight" alt="Suryansh's GitHub Activity Graph" />
 
 </div>
 
